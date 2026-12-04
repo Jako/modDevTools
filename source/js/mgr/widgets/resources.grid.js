@@ -38,7 +38,8 @@ modDevTools.grid.Resources = function (config) {
         }, {
             header: _('moddevtools.grid_actions'),
             renderer: modDevTools.util.actionsRenderer,
-            width: 60,
+            width: 100,
+            fixed: true,
             menuDisabled: true,
             id: 'actions'
         }],
